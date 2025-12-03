@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ma Boutique de Livres</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>📚 Ma Boutique de Livres</h1>
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#livres">Mes livres</a>
+            <a href="#panier">Panier 🛒 (<span id="count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Bienvenue dans ma librairie en ligne</h2>
+        <p>Découvrez mes ouvrages, commandez-les facilement et soutenez mon travail !</p>
+    </section>
+
+    <section id="livres">
+  <h2>Mes Livres</h2>
+  <div class="grid" id="grid-livres">
+    
+  </div>
+</section>
+
+
+    <section id="panier">
+  <h2>Votre Panier 🛒</h2>
+  <ul id="liste-panier"></ul>
+  <p id="total">Total : 0 €</p>
+  <button id="paiement" onclick="payer()" style="display:none;">Payer maintenant</button>
+</section>
+
+
+    <section id="paiement">
+        <h2>Paiement 💳</h2>
+        <button id="checkout-button">Payer avec Stripe</button>
+    </section>
+
+    <footer>
+        <p>© 2025 - Ma Boutique de Livres</p>
+    </footer>
+
+    <!-- Stripe JS -->
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="script.js"></script>
+</body>
+</html>
